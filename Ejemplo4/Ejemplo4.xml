@@ -1,0 +1,10 @@
+<colores>
+    <color>
+        <nombre>Rojo</nombre>
+        <codigo_hexadecimal>#FF0000</codigo_hexadecimal>
+    </color>
+    <color>
+        <nombre>Azul</nombre>
+        <codigo_hexadecimal>#0000FF</codigo_hexadecimal>
+    </color>
+</colores>
